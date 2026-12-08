@@ -1,4 +1,4 @@
-# YukAturDuit — Aplikasi PWA Manajemen Keuangan Pribadi (Rupiah)
+# Tekno-Finance — Aplikasi PWA Manajemen Keuangan Pribadi (Rupiah)
 
 Aplikasi web progresif (**PWA**) berbasis **React + TypeScript + Vite + Tailwind CSS** dengan tema dominan **Biru** dan format mata uang **Rupiah (`Rp`)**. Dirancang dengan tampilan *mobile-first* agar terasa seperti aplikasi HP asli dan bisa langsung di-install ke layar utama (*Add to Home Screen*).
 
@@ -28,7 +28,7 @@ Aplikasi web progresif (**PWA**) berbasis **React + TypeScript + Vite + Tailwind
 
 Pastikan **Node.js** (v18 atau lebih baru) sudah terpasang.
 
-1. Buka terminal di folder proyek `yukaturduit`, lalu install dependensi:
+1. Buka terminal di folder proyek `Tekno-Finance`, lalu install dependensi:
    ```bash
    npm install
    ```
@@ -53,9 +53,9 @@ Pastikan **Node.js** (v18 atau lebih baru) sudah terpasang.
 Proyek ini sudah dilengkapi `vercel.json` dan `vite-plugin-pwa`, jadi siap langsung di-deploy:
 
 ### Cara Paling Mudah (Via GitHub + Vercel)
-1. Upload folder `yukaturduit` ke repository **GitHub** kamu.
+1. Upload folder `Tekno-Finance` ke repository **GitHub** kamu.
 2. Buka [vercel.com](https://vercel.com), login, lalu klik **Add New → Project**.
-3. Pilih repository `yukaturduit`:
+3. Pilih repository `Tekno-Finance`:
    - **Framework Preset**: `Vite` (otomatis terdeteksi)
    - **Build Command**: `npm run build`
    - **Output Directory**: `dist`
